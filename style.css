@@ -1,0 +1,74 @@
+﻿:root {
+    --blue: #1E3A8A;
+    --white: #FFFFFF;
+    --black: #0A0A0A;
+    --accent: #2563EB;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(to bottom, #2c2c2c, #000814); /* верх серый → низ чёрно-синий */
+    color: white;
+}
+
+header {
+    background: linear-gradient(135deg, var(--blue), #0F172A);
+    padding: 28px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Адаптивность для телефонов */
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+        nav a {
+            display: block;
+            margin: 8px;
+            font-size: 16px;
+        }
+
+    .hero {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .btn {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    h1, h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+footer {
+    padding: 24px;
+    text-align: center;
+    color: #9CA3AF;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    background: #0B1220;
+}
